@@ -8,7 +8,7 @@
 
 Please report suspected vulnerabilities **privately** before any public disclosure by emailing:
 
-* **Email:** `buyatao@gbase.cn`
+* **Email:** `psirt@gbase.cn`
 * **Subject Format:** `[Vulnerability Report] <Product Name & Version> - <Brief Summary>`
 * **PGP Encryption (Optional):** If you require encrypted communication, please request our current PGP public key in your initial email or refer to this repository once published.
 
@@ -26,7 +26,7 @@ To help our Product Security Incident Response Team (PSIRT) reproduce and assess
 4. **Impact Assessment:** What an attacker can achieve (e.g., Remote Code Execution, Privilege Escalation, Denial of Service, Information Disclosure).
 5. **Reporter Information:** Your name/handle, organization (if applicable), and any preferred acknowledgment name or disclosure timeline.
 
-**Privacy Notice (Reporter Information):** Reports are received and handled by General Data Technology Co., Ltd. (contact: `buyatao@gbase.cn`). We use the name, organization, and contact details you provide only to validate and fix the reported vulnerability and to communicate with you. We retain this information for up to 3 years after the vulnerability report is closed, or as required by applicable law. You may request access to, correction of, or deletion of your information by contacting `buyatao@gbase.cn`.
+**Privacy Notice (Reporter Information):** Reports are received and handled by General Data Technology Co., Ltd. (contact: `psirt@gbase.cn`). We use the name, organization, and contact details you provide only to validate and fix the reported vulnerability and to communicate with you. We retain this information for up to 3 years after the vulnerability report is closed, or as required by applicable law. You may request access to, correction of, or deletion of your information by contacting `psirt@gbase.cn`.
 
 ---
 

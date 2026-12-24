@@ -2,8 +2,8 @@
 
 This repository hosts the official English **Vulnerability Disclosure Policy**, **Security Scope**, and **Security Advisories** for **General Data Technology Co., Ltd. (GBase)**.
 
-* **Official Website:** [https://www.gbase.cn/en](https://www.gbase.cn/en)
-* **Security Contact:** `buyatao@gbase.cn`
+* **Official Website:** [https://www.gbasedatabase.com/](https://www.gbasedatabase.com/)
+* **Security Contact:** `psirt@gbase.cn`
 * **Vulnerability Disclosure Policy:** See [SECURITY.md](./SECURITY.md)
 * **English Security Advisories:** See [advisories/](./advisories/README.md) (and the repository **Security → Advisories** tab)
 
